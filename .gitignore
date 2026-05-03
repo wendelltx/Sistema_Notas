@@ -1,0 +1,15 @@
+# Compilados
+bin/
+out/
+*.class
+
+# Configurações da IDE (Eclipse e IntelliJ)
+.idea/
+.settings/
+.classpath
+.project
+*.iml
+
+# Arquivos do Sistema Operacional
+Thumbs.db
+.DS_Store
