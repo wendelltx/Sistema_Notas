@@ -27,6 +27,7 @@ O projeto está estruturado em três classes principais:
 * **`GerenciadorTurma`**: Gerencia um conjunto fixo de até 4 alunos utilizando um array. É responsável por cadastrar alunos, emitir boletins de toda a turma e identificar o aluno com a maior média.
 * **`TesteNotas`**: Classe de entrada do sistema. Contém o menu interativo (`do-while` e `switch`) que permite ao usuário interagir com as funcionalidades do sistema.
 
-## 👤 Autor
-* **Nome:** [Wendell Henrique Teixeira]
-* **Turma:** [SUA TURMA AQUI]
+### 5. Identificação do Aluno
+* **Nome:** Wendell Henrique Teixeira
+* **Turma:** Informática 2º Período - CEFET-MG
+* **Professor:** MSc Rodrigo de Lima Cunha
